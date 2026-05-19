@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MauiAppHotel.Views.Introducao"
+    BackgroundColor="#0F172A">
+
+    <VerticalStackLayout Padding="20" Spacing="30">
+
+        <CarouselView HeightRequest="500">
+
+            <CarouselView.ItemsSource>
+                <x:Array Type="{x:Type x:String}">
+                    <x:String>1</x:String>
+                    <x:String>2</x:String>
+                    <x:String>3</x:String>
+                </x:Array>
+            </CarouselView.ItemsSource>
+
+            <CarouselView.ItemTemplate>
+                <DataTemplate>
+
+                    <VerticalStackLayout Spacing="20">
+
+                        <Image Source="hotel.png"
+                               HeightRequest="250"
+                               Aspect="AspectFit"/>
+
+                     <Label Text="Empire Hotel"
+               FontSize="36"
+               FontAttributes="Bold"
+               TextColor="White"
+               HorizontalOptions="Center"/>
+
+                    <Label Text="Conforto, sofisticação e experiências inesquecíveis."
+               FontSize="16"
+               TextColor="white"
+               HorizontalTextAlignment="Center"/>
+
+
+                    </VerticalStackLayout>
+
+                </DataTemplate>
+            </CarouselView.ItemTemplate>
+
+        </CarouselView>
+
+        <Button Text="Começar"
+        BackgroundColor="#C8A96B"
+        TextColor="White"
+        FontAttributes="Bold"
+        CornerRadius="20"
+        HeightRequest="45"
+        WidthRequest="180"
+        FontSize="16"
+        HorizontalOptions="Center"
+        Clicked="Button_Clicked"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>
+    

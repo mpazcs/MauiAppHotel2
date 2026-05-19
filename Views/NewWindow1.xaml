@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.Sobre"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="#F5F7FA">
+
+    <VerticalStackLayout Padding="30"
+                         VerticalOptions="Center"
+                         Spacing="20">
+
+        <Label Text="Sobre"
+               FontSize="40"
+               FontFamily="Kalam"
+               TextColor="#14213D"
+               HorizontalTextAlignment="Center"/>
+
+        <Frame BackgroundColor="White"
+               BorderColor="#D6DCE5"
+               CornerRadius="20"
+               Padding="20">
+
+            <VerticalStackLayout Spacing="10">
+
+                <Label Text="Aplicativo de hospedagem desenvolvido em .NET MAUI."
+                       FontSize="18"
+                       TextColor="#1E293B"/>
+
+                <Label Text="Desenvolvido por Mariana Paz"
+                       FontSize="18"
+                       TextColor="#14213D"/>
+
+                <Label Text="Ano de desenvolvimento: 2026"
+                       FontSize="18"
+                       TextColor="#14213D"/>
+
+            </VerticalStackLayout>
+
+        </Frame>
+
+        <Button Text="Voltar"
+                Clicked="Button_Clicked"
+                BackgroundColor="#14213D"
+                TextColor="White"
+                CornerRadius="15"/>
+
+    </VerticalStackLayout>
+
+</ContentPage>
